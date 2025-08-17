@@ -16,7 +16,6 @@ return {
         "clang-format",
         "pyright",
         "ruff",
-        "ruff-lsp",
       })
     end,
   },

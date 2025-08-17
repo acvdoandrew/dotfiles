@@ -17,6 +17,8 @@ return {
         "lua",
         "python",
         "rust",
+        "cpp",
+        "c",
       },
       query_linter = {
         enable = true,
